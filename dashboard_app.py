@@ -12,12 +12,11 @@ try:
     from analyzer.processor import load_device_data
     from analyzer.metrics import calculate_daily_metrics
     from analyzer.diagnostics import run_diagnostics
-except ImportError:
-    import sys
-    sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-    from analyzer.processor import load_device_data
-    from analyzer.metrics import calculate_daily_metrics
-    from analyzer.diagnostics import run_diagnostics
+except ModuleNotFoundError:
+    from processor import load_device_data
+    from metrics import calculate_daily_metrics
+    from diagnostics import run_diagnostics
+
 
 # App Configuration & Design
 st.set_page_config(
