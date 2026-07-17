@@ -1,0 +1,83 @@
+{
+  "backup_date": "2026-07-17T00:08:39+05:00",
+  "inverter_sn": "2411306503",
+  "device_information": {
+    "collector_sn": "3519524247",
+    "module_version": "LSW5_SSL32_5406_0.04",
+    "main_board": "2106-1172-1807",
+    "hmi_version": "1001-4050"
+  },
+  "battery_settings": {
+    "batt_type": "BMS Lithium Batt",
+    "battery_capacity_ah": 600,
+    "max_charge_current_a": 175,
+    "max_discharge_current_a": 300,
+    "batt_shutdown_pct": 15,
+    "batt_restart_pct": 25,
+    "batt_low_pct": 20,
+    "grid_charge": "Enable",
+    "grid_charge_current_a": 100,
+    "grid_start_pct": 30
+  },
+  "system_work_mode_1": {
+    "system_work_mode": "Selling First",
+    "solar_sell": "Enable",
+    "max_solar_power_w": 20000,
+    "max_sell_power_w": 10000,
+    "energy_pattern": "Load First",
+    "zero_export_power_w": 20
+  },
+  "system_work_mode_2": {
+    "time_of_use": "ON",
+    "time_slots": [
+      {
+        "slot": 1,
+        "start_time": "06:00",
+        "end_time": "09:00",
+        "power_w": 20000,
+        "target_soc_pct": 99,
+        "grid_charge": "OFF"
+      },
+      {
+        "slot": 2,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "power_w": 20000,
+        "target_soc_pct": 99,
+        "grid_charge": "OFF"
+      },
+      {
+        "slot": 3,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "power_w": 20000,
+        "target_soc_pct": 99,
+        "grid_charge": "OFF"
+      },
+      {
+        "slot": 4,
+        "start_time": "18:50",
+        "end_time": "23:10",
+        "power_w": 20000,
+        "target_soc_pct": 40,
+        "grid_charge": "OFF"
+      },
+      {
+        "slot": 5,
+        "start_time": "23:10",
+        "end_time": "03:00",
+        "power_w": 20000,
+        "target_soc_pct": 70,
+        "grid_charge": "ON"
+      },
+      {
+        "slot": 6,
+        "start_time": "03:00",
+        "end_time": "06:00",
+        "power_w": 20000,
+        "target_soc_pct": 99,
+        "grid_charge": "ON"
+      }
+    ]
+  }
+}
