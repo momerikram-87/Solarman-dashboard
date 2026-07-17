@@ -1,0 +1,8 @@
+requests
+pandas
+numpy
+plotly
+matplotlib
+jinja2
+python-dotenv
+openpyxl
